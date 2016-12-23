@@ -1,8 +1,14 @@
-Welcome to the buildfarm wiki!
 # Başlangıç
+* Eğer yüklü değil ise dev-tools paketi yüklenir.
+
+  `pisi it limelinux-dev-tools`
+
+  checkelf betiği bu paketin içerisinde bulunur.
+
 * buildfarm kodları yerel diske indirilir.
 
     `git clone https://github.com/LimeLinux/buildfarm.git`
+
 * İndirilen dizine girilir kurulum betiği çalıştırılır.
 
    `python setup.py install`
@@ -21,4 +27,6 @@ Welcome to the buildfarm wiki!
 
    `buildfarm-init`
 
-   Bu aşamada gerekli dizinler oluşturulur, uzaktaki paket dosyaları ayar dosyasında(buildfarm.conf) belirtilen dizine indirilir.
+   Bu aşamada gerekli dizinler oluşturulur, uzaktaki paket dosyaları ayar dosyasında ( buildfarm.conf ) belirtilen dizine indirilir.
+
+* 

@@ -27,6 +27,7 @@
 
    `buildfarm-init`
 
-   Bu aşamada gerekli dizinler oluşturulur, uzaktaki paket dosyaları ayar dosyasında ( buildfarm.conf ) belirtilen dizine indirilir.
+   Bu aşamada gerekli dizinler oluşturulur, 
+   uzaktaki paket dosyaları ayar dosyasında ( buildfarm.conf ) belirtilen dizine indirilir.
 
 * 

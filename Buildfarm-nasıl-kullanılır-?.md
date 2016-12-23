@@ -44,12 +44,12 @@
 
 ## Notlar
 
-* Buildfarm çalıştılmadan önce mutlaka uzak depodan güncelleme alınmalıdır.
+* Buildfarm çalıştırılmadan önce mutlaka uzak depodan güncelleme alınmalıdır.
 
   `buildfarm up`
 
 
-* Depoda henüz derlenemeyen paketler için:
+* Depoda henüz derlenmeyen paketler için:
 
   `buildfarm-missing`
 

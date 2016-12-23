@@ -30,6 +30,17 @@
    Bu aşamada gerekli dizinler oluşturulur, 
    uzaktaki paket dosyaları ayar dosyasında ( buildfarm.conf ) belirtilen dizine indirilir.
 
-* Daha fazla bilgi için 
+* Artık buildfarmı çalıştırabiliriz.İlk başta toolchain ile başlanabileceği gibi 
+(linux- api-headers->glibc->binutils->gcc->binutils->glibc) base ve devel bileşenleri ile başlanarak da farm  çalıştırılabilir.Örneğin:
 
-<http://devel.limelinux.com/guides/releasing/preparing_buildfarm.html>
+  `buildfarm add -p -d glibc -w -s`
+
+
+   `buildfarm add -c -d system.devel -w -s`
+
+
+
+
+* Daha fazla bilgi için aşağıdaki dökümanlar incelenebilir.
+
+   <http://devel.limelinux.com/guides/releasing/preparing_buildfarm.html>

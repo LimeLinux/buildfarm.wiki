@@ -30,4 +30,6 @@
    Bu aşamada gerekli dizinler oluşturulur, 
    uzaktaki paket dosyaları ayar dosyasında ( buildfarm.conf ) belirtilen dizine indirilir.
 
-* 
+* Daha fazla bilgi için 
+
+<http://devel.limelinux.com/guides/releasing/preparing_buildfarm.html>

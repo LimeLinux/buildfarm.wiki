@@ -5,7 +5,7 @@ Welcome to the buildfarm wiki!
     `git clone https://github.com/LimeLinux/buildfarm.git`
 * İndirilen dizine girilir kurulum betiği çalıştırılır.
 
-   `python setup.py`
+   `python setup.py install`
 
 * Pisi için gerekli ayarlamalar (mimari ,sürüm numarası) yapılır.
   

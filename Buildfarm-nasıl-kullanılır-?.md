@@ -39,7 +39,19 @@
    `buildfarm add -c -d system.devel -w -s`
 
 
+    `buildfarm run -f -r`
 
+
+## Notlar
+
+* Buildfarm çalıştılmakdan önce mutlaka uzak depodan güncelleme alınmalıdır.
+`buildfarm up`
+
+* Depoda henüz derlenemeyen paket için:
+
+  `buildfarm-missing`
+
+ komutu kullanılır.
 
 * Daha fazla bilgi için aşağıdaki dökümanlar incelenebilir.
 

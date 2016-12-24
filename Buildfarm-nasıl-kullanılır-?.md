@@ -59,5 +59,7 @@
 * Daha fazla bilgi için aşağıdaki dökümanlar incelenebilir.
 
    <http://devel.limelinux.com/guides/releasing/preparing_buildfarm.html>
+
    <http://bayzzz.blogspot.com.tr/2010/01/buildfarm.html>
+
    <http://blog.metebilgin.com/?p=82>
